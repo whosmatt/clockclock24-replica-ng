@@ -313,17 +313,17 @@
   <div class="btn" style="width:150px" id="con-0" onclick="selectConnection(0)">HOTSPOT</div>
   <div class="btn" style="width:150px" id="con-1" onclick="selectConnection(1)">EXTERNAL</div>
 </div>
-<form id="external" class="hidden" onsubmit="return false;">
+<form id="external" class="hidden" onsubmit="saveConnection(); return false;">
   <input type="text" id="hostname" class="input-text" placeholder="HOSTNAME"/>
   <input type="text" id="ssid" class="input-text" placeholder="SSID" minlength="1" required/>
-  <input type="password" id="password" class="input-text" placeholder="PASSWORD" minlength="1" required/>
-  <button type="submit" class="btn" style="width:100px" onclick="saveConnection()">SAVE</button>
+  <input type="password" id="password" class="input-text" placeholder="PASSWORD (optional)"/>
+  <button type="submit" class="btn" style="width:100px">SAVE</button>
 </form>
 <div class="spacer"></div>
 <div class="title">
   MQTT Configuration
 </div>
-<form id="mqtt-form" onsubmit="return false;">
+<form id="mqtt-form" onsubmit="saveMqttConfig(); return false;">
   <div style="display: flex; align-items: center; margin: 4px;">
     <input type="checkbox" id="mqtt-enabled" style="width: 20px; height: 20px; margin: 0 8px 0 0; cursor: pointer;"/>
     <label for="mqtt-enabled" style="cursor: pointer;">Enable MQTT</label>
@@ -332,7 +332,7 @@
   <input type="number" id="mqtt-port" class="input-text" placeholder="PORT" value="1883" min="1" max="65535"/>
   <input type="text" id="mqtt-username" class="input-text" placeholder="USERNAME (optional)"/>
   <input type="password" id="mqtt-password" class="input-text" placeholder="PASSWORD (optional)"/>
-  <button type="submit" class="btn" style="width:100px" onclick="saveMqttConfig()">SAVE</button>
+  <button type="submit" class="btn" style="width:100px">SAVE</button>
 </form>
 <div class="spacer"></div>
 <div class="title">
